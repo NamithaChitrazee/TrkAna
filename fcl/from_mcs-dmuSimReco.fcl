@@ -1,0 +1,8 @@
+#include "EventNtuple/fcl/from_mcs-mockdata.fcl"
+
+physics.analyzers.EventNtuple.trk.fits : [ @local::Dmu ]
+physics.analyzers.EventNtuple.trk.fits[0].branchname : "trk"
+physics.analyzers.EventNtuple.trk.fits[0].trkDtDtTag : "TrkDtDtDmu:KKDmu"
+physics.analyzers.EventNtuple.FillTriggerInfo : false
+physics.producers.TrkDtDtDmu : @local::TrkDtDtDmu
+physics.EventNtuplePath : [ MergeKKDmu, PBIWeight, TrkQualDmu, TrkDtDtDmu ]

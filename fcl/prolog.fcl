@@ -75,6 +75,11 @@ TrkPIDDe : @local::TrkPIDProducers.TrkPID
 TrkPIDDe.KalSeeds : [ "KKDe" ]
 TrkPIDDe.KalSeedDtDts : ["TrkDtDtDe:KKDe"]
 
+# Modules for from_mcs-dmuSimReco.fcl (only contains Dmu fits)
+# Note: no TrkPIDDmu — the Dmu branch carries no trkPIDTags
+TrkDtDtDmu : @local::TrkPIDProducers.TrkDtDt
+TrkDtDtDmu.kalSeeds : [ "KKDmu" ]
+
 #################################
 # Trigger
 #################################
@@ -204,7 +209,7 @@ MergeKKSeparatePath : [ MergeKKAll, MergeKKDe, MergeKKUe, MergeKKDmu, MergeKKUmu
 De : { input : "MergeKKDe"
   branchname : "de"
   fill : true
-  options : { fillMC : true  fillHits : false genealogyDepth : -1 matchDepth : -1 }
+  options : { fillMC : true  fillHits : true genealogyDepth : -1 matchDepth : -1 }
   trkQualLeaves : [ { leafname : "" inputTag : "TrkQualDe:ANN" modelVersion : "ANN1_v2.0" } ]
   trkPIDTags : ["TrkPIDDe"]
   trkDtDtTag : "TrkDtDt:KKDe"
