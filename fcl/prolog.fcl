@@ -261,16 +261,10 @@ MergeKKSeparatePath : [ MergeKKAll, MergeKKDe, MergeKKUe, MergeKKDmu, MergeKKUmu
 De : { input : "MergeKKDe"
   branchname : "de"
   fill : true
-<<<<<<< HEAD
-  options : { fillMC : true  fillHits : true genealogyDepth : -1 matchDepth : -1 }
-  trkQualLeaves : [ { leafname : "" inputTag : "TrkQualDe:ANN" modelVersion : "ANN1_v2.0" } ]
-  trkPIDTags : ["TrkPIDDe"]
-=======
   options : { fillMC : true  fillHits : false genealogyDepth : -1 matchDepth : -1 }
   mvaTags          : [ "TrkQualDe:ANN", "TrkPID:KKDe", "TrkOnlyPID:KKDe" ] # MergeKKDe keeps the KKDe order
   mvaBranches      : [ "qual",          "pid",         "pid_trk"         ]
   mvaModelVersions : [ "ANN1_v2.0",     "TrackPID_v1", "TrkOnlyPID_v0"   ]
->>>>>>> 797ba678133f7ea577494cf6d6e1f15238ef14c9
   trkDtDtTag : "TrkDtDt:KKDe"
 }
 Ue : { input : "MergeKKUe"
