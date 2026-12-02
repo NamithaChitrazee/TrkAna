@@ -90,7 +90,7 @@ TrkOnlyPIDDe.KalSeeds : [ "KKDe" ]
 TrkOnlyPIDDe.KalSeedDtDts : ["TrkDtDtDe:KKDe"]
 
 # Modules for from_mcs-dmuSimReco.fcl (only contains Dmu fits)
-# Note: no TrkPIDDmu — the Dmu branch carries no trkPIDTags
+# Note: no TrkPIDDmu, the Dmu branch carries no trkPIDTags
 TrkDtDtDmu : @local::TrkPIDProducers.TrkDtDt
 TrkDtDtDmu.kalSeeds : [ "KKDmu" ]
 
